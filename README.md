@@ -1,4 +1,7 @@
-# Andre Phan
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Andre Phan" src="assets/header-light.svg" width="100%">
+</picture>
 
 I'm Andre (Dinh Tung Phan), a data science student at the University of Melbourne. Most of my work sits where machine learning meets real products: agents, retrieval, and LLM evaluation.
 
@@ -8,7 +11,7 @@ I'm Andre (Dinh Tung Phan), a data science student at the University of Melbourn
 - Building [**Connect3**](https://connect3.app), where UniMelb students find clubs and events and clubs sell tickets and run memberships.
 - Building [**aiXiv-RAG**](https://github.com/Tung-Phan-Dinh/aiXiv-RAG), a harness for measuring how a RAG system's answers change when its corpus changes.
 - Testing whether an LLM judge can reliably grade LLM advice it can't verify itself.
-- AI Engineer Intern at **CSIRO** Mineral Resources, working on RAG evaluation (Nov 2026 to Feb 2027).
+- AI Engineer Intern at **CSIRO** Mineral Resources, working on building and evaluating RAG system.
 - Product Director @ **DSCubed**.
 
 ### Selected work
