@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Andre Phan" src="assets/header-light.svg" width="100%">
+  <img alt="Andre" src="assets/header-light.svg" width="100%">
 </picture>
 
-I'm Andre (Dinh Tung Phan), a data science student at the University of Melbourne. Most of my work sits where machine learning meets real products: agents, retrieval, and LLM evaluation.
+I'm Andre (Tung Phan), a data science student at the University of Melbourne. Most of my work sits where machine learning meets real products: agents, retrieval, and LLM evaluation.
 
 ### Now
 
